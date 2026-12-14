@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1796899511 source:c:\users\vishvanthsb\documents\c++\database\main.cpp
+	<string>
+	<iostream>
+	<fstream>
+	<string>
+
